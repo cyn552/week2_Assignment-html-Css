@@ -1,0 +1,231 @@
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Grande', Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #1e222b; /* Sleek dark theme backdrop */
+    color: #e2e8f0; /* Crisp contrasting off-white text */
+    line-height: 1.7;
+}
+
+/* ID SELECTOR IMPLEMENTATION */
+#main-header {
+    background-color: #11141a; /* Pitch charcoal container dark shade */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 3px solid #a91d22; /* Vivid deep crimson border line accent */
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+#main-header .academy-logo h1 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+#main-header .navbar ul {
+    list-style: none;
+    display: flex;
+}
+
+#main-header .navbar ul li {
+    margin-left: 30px;
+}
+
+#main-header .navbar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    transition: all 0.3s ease-in-out;
+}
+
+#main-header .navbar ul li a:hover,
+#main-header .navbar ul li a.current-page {
+    color: #a91d22; /* Crimson hover effects */
+}
+
+/* HERO SECTION ELEMENTS */
+.hero-banner {
+    background-color: #161a22;
+    text-align: center;
+    padding: 70px 20px;
+    border-bottom: 1px solid #2d3748;
+}
+
+.hero-banner h2 {
+    font-size: 34px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.hero-banner p {
+    font-size: 17px;
+    color: #94a3b8;
+    margin-bottom: 35px;
+}
+
+.banner-media {
+    max-width: 75%;
+    height: auto;
+    border-radius: 6px;
+    border: 2px solid #2d3748;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5); /* Deep dark-room glow drop shadow */
+}
+
+.academy-intro-box {
+    background-color: #11141a;
+    max-width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    border: 1px solid #2d3748;
+}
+
+/* CSS GRID TRACK DISPLAY MAPPING */
+.track-header-block, .profile-section {
+    text-align: center;
+    padding: 50px 20px 20px 20px;
+}
+
+.grid-layout-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    padding: 30px 8% 70px 8%;
+}
+
+.track-item-card {
+    background-color: #11141a;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #2d3748;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: transform 0.2s linear;
+}
+
+.track-item-card:hover {
+    transform: scale(1.03); /* Card expands dynamically on hovering interaction */
+}
+
+.track-item-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.track-item-card h3 {
+    padding: 20px 20px 10px 20px;
+    color: #ffffff;
+}
+
+.track-item-card p {
+    padding: 0 20px 25px 20px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* FLEXBOX LAYOUT & COMPACT FORM COMPONENTS */
+.split-flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 60px 8%;
+}
+
+.hub-details-card, .form-wrapper {
+    flex: 1;
+    min-width: 320px;
+    background-color: #11141a;
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #2d3748;
+}
+
+.curated-links-panel {
+    margin-top: 25px;
+    background-color: #1a1012;
+    padding: 20px;
+    border-left: 4px solid #a91d22;
+    border-radius: 4px;
+}
+
+.curated-links-panel ul {
+    margin-top: 10px;
+    list-style-position: inside;
+}
+
+.curated-links-panel a {
+    color: #f1f5f9;
+}
+
+.custom-inquiry-form label {
+    display: block;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.custom-inquiry-form input, 
+.custom-inquiry-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    background-color: #1e222b;
+    border: 1px solid #475569;
+    color: white;
+    border-radius: 4px;
+}
+
+.custom-inquiry-form button {
+    margin-top: 25px;
+    background-color: #a91d22;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: background 0.2s ease;
+}
+
+.custom-inquiry-form button:hover {
+    background-color: #7f1216;
+}
+
+/* FOOTER ID SELECTION */
+#footer-panel {
+    background-color: #11141a;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #2d3748;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* VIEWPORT RESPONSIVENESS BREAKPOINT */
+@media (max-width: 768px) {
+    #main-header {
+        flex-direction: column;
+        padding: 20px;
+    }
+    #main-header .navbar ul {
+        margin-top: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+    #main-header .navbar ul li {
+        margin: 10px 0;
+    }
+    .split-flex-container {
+        flex-direction: column;
+    }
+}
